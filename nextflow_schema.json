@@ -483,8 +483,7 @@
                 },
                 "arguments_spades": {
                     "type": "string",
-                    "default": "--rnaviral",
-                    "description": "Arguments for SPAdes tool",
+                    "description": "Extra arguments for SPAdes tool (in addition to --spades_mode)",
                     "fa_icon": "fas fa-cogs",
                     "hidden": true
                 },
